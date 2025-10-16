@@ -1,0 +1,45 @@
+body {
+  font-family: 'Georgia', serif;
+}
+
+
+.container h1{
+font-size: 65px;
+font-weight :900;
+line-height:1.0;
+
+font-family: 'Cinzel', serif;
+letter-spacing: 0.5px;
+}
+.container p{
+  font-size: 32px;
+}
+
+#quoteDisplay {
+  min-height: 100px;
+  margin-top: 30px;
+  opacity: 0;
+  font-size: 45px;
+  transition: opacity 0.6s ease-in-out;
+}
+
+.btn-primary {
+  background-color: blue;
+  border: none;
+  border-radius: none;
+  transition: background-color 0.3s;
+  border: 2px solid linear-gradient(to right, #635e5c, #1d1917);
+  padding: 25px;
+  font-size: 15px;
+width: 230px;
+color: white;
+}
+
+.btn-primary:hover {
+  background-color: green;
+}
+
+
+.fade-in {
+  opacity: 1 !important;
+}
